@@ -1,0 +1,21 @@
+2026-12-30T09:00:12.104233+07:00 kali sshd[2101]: Accepted password for lim from 192.168.1.20 port 50112 ssh2
+2026-12-30T09:14:02.310442+07:00 kali sshd[2140]: Failed password for root from 203.0.113.50 port 41022 ssh2
+2026-12-30T09:14:05.882310+07:00 kali sshd[2142]: Failed password for root from 203.0.113.50 port 41030 ssh2
+2026-12-30T09:14:09.120984+07:00 kali sshd[2144]: Failed password for invalid user admin from 203.0.113.50 port 41038 ssh2
+2026-12-30T09:14:12.551207+07:00 kali sshd[2146]: Failed password for invalid user test from 203.0.113.50 port 41044 ssh2
+2026-12-30T09:14:16.003718+07:00 kali sshd[2148]: Failed password for root from 203.0.113.50 port 41052 ssh2
+2026-12-30T09:14:19.449016+07:00 kali sshd[2150]: Failed password for invalid user oracle from 203.0.113.50 port 41060 ssh2
+2026-12-30T09:14:23.907751+07:00 kali sshd[2152]: Failed password for root from 203.0.113.50 port 41066 ssh2
+2026-12-30T10:02:41.226190+07:00 kali sshd[2203]: Failed password for yong from 192.168.1.35 port 52840 ssh2
+2026-12-30T10:02:49.730055+07:00 kali sshd[2203]: Accepted password for yong from 192.168.1.35 port 52840 ssh2
+2026-12-30T11:30:01.015528+07:00 kali sshd[2288]: Failed password for lim from 198.51.100.23 port 60101 ssh2
+2026-12-30T11:30:04.661903+07:00 kali sshd[2290]: Failed password for lim from 198.51.100.23 port 60109 ssh2
+2026-12-30T11:30:08.274416+07:00 kali sshd[2292]: Failed password for invalid user guest from 198.51.100.23 port 60117 ssh2
+2026-12-30T11:30:11.908832+07:00 kali sshd[2294]: Failed password for invalid user guest from 198.51.100.23 port 60123 ssh2
+2026-12-30T11:30:15.340279+07:00 kali sshd[2296]: Failed password for root from 198.51.100.23 port 60131 ssh2
+2026-12-30T12:45:33.500612+07:00 kali sshd[2351]: Failed password for invalid user pi from 192.0.2.10 port 33810 ssh2
+2026-12-30T12:45:37.118940+07:00 kali sshd[2353]: Failed password for invalid user pi from 192.0.2.10 port 33818 ssh2
+2026-12-30T12:45:40.772305+07:00 kali sshd[2355]: Failed password for root from 192.0.2.10 port 33826 ssh2
+2026-12-30T12:45:44.390167+07:00 kali sshd[2357]: Failed password for root from 192.0.2.10 port 33834 ssh2
+2026-12-30T13:05:10.647821+07:00 kali sudo[2410]:      lim : TTY=pts/0 ; PWD=/home/lim ; USER=root ; COMMAND=/usr/bin/grep 'Failed password' /var/log/auth.log
+2026-12-30T14:20:55.093364+07:00 kali sshd[2466]: Accepted password for lim from 192.168.1.20 port 50480 ssh2
