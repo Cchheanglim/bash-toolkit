@@ -6,7 +6,7 @@ cd "$(dirname "$0")" || exit 1
 source lib/ui.sh
 
 print_option() {
-    printf " ${GREY}[%s]${RESET} ${CYAN}%-30s${RESET}" "$1" "$2"
+    printf " ${GREY}%-4s${RESET} ${CYAN}%-30s${RESET}" "[$1]" "$2"
 }
 
 show_menu() {
@@ -20,6 +20,12 @@ show_menu() {
     print_option 6 "Service Checker"
     echo
     print_option 7 "Nmap Scan"
+    print_option 8 "File Change Detector"
+    echo
+    print_option 9 "Account Checker"
+    print_option 10 "Startup Checker"
+    echo
+    print_option 11 "Full Scan and Report"
     print_option 0 "Exit"
     echo
 }
@@ -47,8 +53,12 @@ while true; do
         5) run_module port_inspector.sh ;;
         6) run_module service_checker.sh ;;
         7) run_module nmap_scanner.sh ;;
+        8) run_module file_checker.sh ;;
+        9) run_module account_checker.sh ;;
+        10) run_module startup_checker.sh ;;
+        11) run_module full_scan.sh ;;
         0) print_ok "Goodbye"; exit ;;
-        *) print_error "Please type a number from 0 to 7" ;;
+        *) print_error "Please type a number from 0 to 11" ;;
     esac
 
     printf "\nPress Enter to go back to the menu..."

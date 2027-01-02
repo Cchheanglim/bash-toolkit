@@ -15,7 +15,7 @@ for name in apache2 ssh vsftpd; do
     case $? in
         0) print_ok "$name is active" ;;
         3) print_warning "$name is inactive" ;;
-        4) print_warning "$name is not installed" ;;
+        4) echo "$name is not installed" ;;
         *) print_error "Could not check $name" ;;
     esac
 done

@@ -8,10 +8,14 @@ source lib/ui.sh
 limit=5    # this many failed logins, or more, is suspicious
 
 print_title "Failed Logins"
-echo "1) Real log (/var/log/auth.log)"
-echo "2) Fake log for the demo (samples/auth_demo.log)"
-printf "Choose a log: "
-read -r choice
+if [ "$1" = "look" ]; then
+    choice=1    # the full scan (option 11) asks nothing and reads the real log
+else
+    echo "1) Real log (/var/log/auth.log)"
+    echo "2) Fake log for the demo (samples/auth_demo.log)"
+    printf "Choose a log: "
+    read -r choice
+fi
 
 case "$choice" in
     1) log=/var/log/auth.log ;;

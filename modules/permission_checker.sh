@@ -19,6 +19,11 @@ fi
 echo "$files"
 print_warning "Everyone on this computer can read, change and run these files"
 
+# The full scan (option 11) only looks, so it stops here
+if [ "$1" = "look" ]; then
+    exit
+fi
+
 print_title "Fix them"
 echo "755 means only the owner can change the file."
 echo "Type y to change a file to 755. Type n, or press Enter, to skip it."
